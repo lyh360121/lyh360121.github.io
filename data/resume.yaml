@@ -26,8 +26,8 @@ industry:
       text: "Data Preprocessing, Model Training, Experimental Evaluation."
     - label: Software Engineering
       text: "API Development (FastAPI), Reproducible Experiment Pipelines."
-  # Indices in cv_publications: the four relevant first-author papers.
-  publication_refs: [1, 2, 5, 6]
+  # Indices in cv_publications: selected first-author papers.
+  publication_refs: [7, 1, 2, 5, 6]
 
 areas:
   - Spatiotemporal AI
@@ -115,6 +115,9 @@ conference_presentations:
     format: Oral presentation
 
 publications:
+  - url: /publications/2027-liu-segment-delta/
+    year: 2027
+    status: Accepted
   - url: /publications/2025-liu-sda/
     year: 2026
   - url: /publications/2025-liu-enhanced-trajectory-reconstruction/
@@ -186,3 +189,10 @@ cv_publications:
     detail: "pp. 720-725"
     year: 2025
     doi: 10.1109/ITSC60802.2025.11423186
+  - group: Conference Papers
+    authors: [Yonghui Liu, Inhi Kim]
+    title: "Segment-Delta: Exact and Scalable Replacement Refinement for Trajectory Simplification"
+    venue: ICLR
+    year: 2027
+    status: Accepted
+    url: https://openreview.net/forum?id=cpS85tgdVR

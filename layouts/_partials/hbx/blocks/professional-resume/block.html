@@ -126,7 +126,7 @@
       {{ with site.GetPage .url }}
       <li>
         <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-        <p class="cv-publication-meta">{{ .Params.publication_short | default .Params.publication }} · {{ $entry.year }}</p>
+        <p class="cv-publication-meta">{{ .Params.publication_short | default .Params.publication }}{{ if not $entry.status }} · {{ $entry.year }}{{ end }}</p>
       </li>
       {{ end }}
       {{ end }}

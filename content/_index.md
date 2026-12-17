@@ -2,7 +2,7 @@
 title: ""
 summary: "AI research and engineering in spatiotemporal learning, generative modeling, and representation learning, with applications in autonomous driving and urban mobility."
 date: "2026-10-11"
-lastmod: "2026-10-12"
+lastmod: "2026-12-18"
 type: landing
 design:
   spacing: "4rem"
@@ -17,6 +17,8 @@ sections:
         My research spans **spatiotemporal AI, generative modeling, and representation learning**. My published work covers trajectory reconstruction, motion prediction analysis, and road-network representations using **large language models and graph neural networks**. I am currently developing research systems for **controllable traffic simulation and adaptive sensing**, with applications in autonomous driving and urban mobility.
 
         I am a Ph.D. candidate at **KAIST**, advised by Prof. Inhi Kim in the [TUPA Lab](https://www.inhi.kim/). I received my M.S. from Zhejiang University and previously worked as a software engineer at **Meituan**.
+
+        **December 2026** · [Segment-Delta](/publications/2027-liu-segment-delta/), our work on trajectory simplification, was accepted to **ICLR 2027**.
       primary_action:
         label: Download Academic CV
         url: /uploads/Yonghui_Liu_CV.pdf
